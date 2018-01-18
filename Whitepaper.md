@@ -5,6 +5,8 @@
 
 Version 1.25 - January 2018
 
+[Get the PDF](https://geeqcorp.github.io/papers/geeq_white_paper.pdf)
+
 ## Abstract
 
 We propose a scalable, inexpensive, and computationally light approach to building blockchains called the Catastrophic
@@ -36,14 +38,14 @@ to create new platforms to take advantage of blockchain’s potential.
     * [Cost](#geeq_cost)
     * [Scalability](#geeq_scalability)
     * [Updating Protocols without Violating Protocol](#updating_protocols)
-5. Applications
-    * Micropayment Platform
-    * General Payment Platform
-    * University Student ID Card Cashless Payments
-    * Tokenized Trading of Assets
-    * Validation of Records and IoT data
-    * Generalized Platform for Other Blockchain Startups
-6. Conclusion
+5. [Applications](#applications)
+    * [Micropayment Platform](#micropayment)
+    * [General Payment Platform](#general_payment)
+    * [University Student ID Card Cashless Payments](#student_card)
+    * [Tokenized Trading of Assets](#tokenized_trading)
+    * [Validation of Records and IoT data](#iot)
+    * [Generalized Platform for Other Blockchain Startups](#platform)
+6. [Conclusion](#conclusion)
 
 ## <a name="introduction">1. Introduction</a>
 
@@ -605,6 +607,299 @@ allows the creation of new quantum-ready instances of existing
 chains and applications for users to migrate to as quantum technology
 matures. This makes GeeqChain more future-proof than any existing
 blockchain platform.
+
+## <a name="applications">5. Applications</a>
+
+In this section, we outline a number of possible applications that could be
+built on GeeqChain genesis blocks.
+
+### <a name="micropayment">Micropayment Platform</a>
+
+The low cost and high transactions volume of GeeqChain make it ideally
+suited for use as a micropayments platform. This might be implemented as
+part of a smart city system to allow citizens to pay for parking, bridge tolls,
+subway fares, items in vending machines, or minor city services. Consumers
+could use an instance of GeeqChain to buy entertainment, gaming, and other
+content on the Internet from various providers. IoT devices could make
+micropayments via GeeqChain to buy and sell services (CPU cycles, sharded
+storage, or electricity produced by solar panels, for example).
+
+As an example of the revenue potential of GeeqChain, consider a micropayment
+platform using the following fee structure (only one of many possible
+fee structures):
+
+Fixed fee to the node receiving the transaction: .1¢
+Percentage fee paid and divided over nodes: .25%
+Percentage fee paid to GeeqCorp: .25%
+Maximum fee for any transaction: 10.1¢
+
+Assume the following level of use:
+
+Transactions per second: 10
+Average transaction amount: 25¢
+No transactions over $20
+
+If there are 10 transactions per second, there would be a total of approximately
+300M per year with a total value of about $80M. If there were 100
+validating nodes, each node would receive about 3M transactions per year
+and be paid $3k in fixed fees. The nodes collectively, and GeeqCorp individually,
+each get a fee of .25% of the total transactions value, or $200k. This
+gives each node a revenue of $5k and a net profit of $3.2k. GeeqCorp gets a
+pure profit of $200k.
+
+### <a name="general_payment">General Payment Platform</a>
+
+Suppose instead that an instance of GeeqChain was deployed as a general
+payment platform such as PayPal or Visa/MC. Using the same very low fee
+structure, suppose there are 100 validating nodes, 10 transactions per second,
+but all transactions are over $20. This gives an annual transaction volume
+of over $60B. Given that Bitcoin volume in 2017 is more than $300B as
+of November 15, this is not an unreasonably high estimate. In this example,
+nodes get a revenue of $150k per year while GeeqCorp gets a net profit of
+$15M.
+
+### <a name="student_card">University Student ID Card Cashless Payments</a>
+
+Thousands of universities, hospitals, and corporations with large campuses
+use third parties to enable cashless payment systems using ID cards. These
+cards may be restricted to meal plans and internal fees, extend to dollar
+transactions at bookstores and local businesses, and may even incorporate
+credit and debit card functions. CBORD is one of the major providers of such
+services and charges fees to participating merchants of up to 6%. Additional
+fees are charged for ATM use, debit card transactions, and even for recharging
+prepaid versions of such cards. Hong Kong has long used the “Octopus
+Card” for bus and subway fares and now has an extensive network of merchants
+who accept this prepaid card for various goods and services. Other
+cards of this type are linked directly to the VISA or MC payment networks and
+have standard credit card fees.
+
+A university or corporate environment offers two significant advantages
+that make it ideal for GeeqChain payment systems. First, all the users are
+known to the system and pre-vetted. This means that KYC and AML<sup>[\[24\]](#en24)</sup> compliance
+is comparatively easy. Second, the university or corporation stands as
+the guarantor of the tokenized dollars that move over the network.<sup>[\[25\]](#en25)</sup> In the
+simplest case, students pay dollars into student accounts, and the university
+creates a corresponding number of tokens in the student’s account on the
+university's GeeqChain. Merchants and others who accept these tokens from
+students through the campus GeeqChain can request that the tokens be
+transferred by the university to their own bank accounts via a free ACH transaction.
+The tokens would then be removed from the chain.
+
+Closed payment systems such as these would require little if any technical
+expertise on the part of the token authority and the transactions costs of
+keeping accounts on the chain would be extremely small. The only potentially
+significant cost would be establishing a reliable Point of Sale authentication
+system to allow the cards to be used. Cellphone apps with multifactor
+identification is one possible approach to solving this problem.
+
+### <a name="tokenized_trading">Tokenized Trading of Assets</a>
+
+Assets such as stocks, bonds, real estate, and commodities such as gold,
+can be represented by tokens on a blockchain, either through a simple system
+of accounts, or a system in which each individual item is considered a
+separate, unique object to be traded. In the latter case, the business logic of
+the host GeeqChain would need to be customized to require that each
+unique token exist in one and only one account to be considered valid.
+Another option might be a mixed approach where stocks issued by a given
+company are represented as homogeneous tokens that use the standard Bitcoin-
+type accounting logic. Stocks issued by different companies, or different
+types of stock issued by the same company (preferred or common, for
+example), would use different tokens that may not be added together. Thus,
+an agent might have 50 shares of IBM and 75 shares of Microsoft. IBM shares
+would be represented by homogeneous tokens but of a type that could not
+be added together with similarly homogeneous Microsoft tokens.
+
+Tokenized exchanges would be built on federated instances of GeeqChain
+and transactions fees paid to validating nodes in GeeqCoin. Since every
+instance has Strategically Provable Security for validation, all asset tokens
+and GeeqCoin transactions fees may be safely moved between accounts of
+different types on different chains. A company that wished to make a stock
+issue would obtain a genesis block signed by GeeqCorp containing colored
+tokens to represent the asset. The genesis block would contain no Geeq-
+Coins, so paying transactions fees would require that they be moved onto
+the new chain from another federated GeeqChain. From then on, the new
+chain would be able to interact with the rest of the GeeqChain ecosystem.
+
+It might be convenient to maintain each asset/token type on a separate
+chain (for example, all IBM stock might trade on its own instance of GeeqChain).
+Alternatively, brokerage houses might set up separate instances of
+a GeeqChain for their clients, each of which holds many different types of
+tokens. These in-house chains might include logic to write balances to
+accounts with encrypted information available only to the brokerage house
+to allow it to identify the clients behind the public key address. This would
+facilitate KYC and AML efforts, reporting information to the proper tax
+authorities, and allow the brokerage house to create aggregated reports for
+their clients. All of these functions are possible using federated chains, and
+all would be done without the brokerage house assuming actual control of a
+client’s assets. Provided the private key remained with the user, only the
+user would be able to write a valid transaction. As a result, embezzling from
+clients becomes impossible, while client privacy is protected to the extent
+that the law allows.
+
+A similar approach would work for registering physical assets such as cars
+or property titles. Since each object is unique, it would be represented by a
+uniquely identified GeeqToken. Federated chains holding such tokens would
+include logic that allows an organizational unit, such as a state department
+of motor vehicles or county clerk (called a “token authority”), to create
+signed tokens attesting to the car’s existence or the validity of the deed.
+Reassigning ownership or removing the registration of an asset would be a
+simple, uniform, streamlined and low cost process using the token authority’s
+GeeqChain. Different token authorities could also cooperate and coordinate
+using their federated chains to transfer auto titles to different states or to
+help other agencies collect property taxes, for example.
+
+GeeqCorp would charge fees for issuing genesis blocks, licensing fees for
+use of the IP, or could include business logic on the new chains that give
+GeeqCorp a fee for various transactions or executions of protocols.
+
+### <a name="iot">Validation of Records and IoT data</a>
+
+Public records, transaction audit trails, the activities of medical devices,
+and telemetry for sensors and alarms, are all examples of cases where there
+are large volumes of data that need to be publicly available, auditable,
+shareable, and/or provable, but where each data item individually has low
+value. The fact that GeeqChain provides SPS quality validation and time
+stamp services at a marginal cost of $.0006 per item (or even less) makes it
+economically practical to place such data on blockchains. Revenue models
+might be as simple as charging a multiple of the marginal cost per item, or
+licensing the use of an instance of GeeqChain to a municipality, hospital
+chain, or IoT manufacturer. Logistics chains, two-sided markets using
+blockchain, and cases with more valuable data, would use similar revenue
+models.
+
+### <a name="platform">Generalized Platform for Other Blockchain Startups</a>
+
+Ethereum has created an ecosystem of blockchain startups through its
+ERC20 token standard. Startups create their own tokens in a fairly flexible
+way and then use an Ethereum smart contract to validate transactions.
+ERC20 contracts contain a mapping of public key addresses to balances of
+native tokens (the ledger state of the ERC20 token) and rules for moving
+tokens between accounts. The ledger state in the contract is updated as
+users make transactions and, as a result, startups can take advantage of
+Ethereum's mining network for validation.
+
+This all comes at a cost. Updating the ledger-state in the ERC20 contract
+requires paying the Ethereum Virtual Machine (EVM) to run the contract each
+time. If the business logic used by the startup’s contract requires using offchain
+data from oracles, users, or other smart contracts, EVM usage
+becomes more intense. Even for very simple transactions, average Ethereum
+fees are around $.15. Keeping the ledger state current in more complex
+ERC20 contracts could turn out to be quite expensive.
+
+One solution is to keep transactions, data, and the ledger state in a private
+side-chain created by the startup. Hashes of the ledger state might be written
+to the Ethereum chain periodically to provide PoW validated checkpoints
+that could be used to verify the continuity of the history of the side-chain. It
+is usually impractical to have the side-chain itself validated by PoW since
+that would require establishing and paying a large network of dedicated miners.
+As a result, PoS is used in most cases. We have already discussed the
+security problems with PoS which multiply when the set of stake-holders is
+small or poorly compensated, as they usually are on new side-chains. Thus,
+side-chains offer limited security for users and are difficult and potentially
+expensive to setup.
+
+Another alternative is to keep the data needed to support the business
+logic of a platform (and maybe even transactions waiting to be written to the
+ERC20 contract) in a private database. For example, a logistics chain might
+keep signed receipts handing off cargoes between truckers, warehouse
+managers, shippers, and other users in a database and give access only to
+those who have a need to know. Reputational data regarding agents,
+escrowed tokens, or bids and asks in two-sided markets might similarly be
+kept off-chain in databases, which save the costs of writing each item or
+transaction to a verified Ethereum block. The problem with this is that it
+requires users to trust the platform that holds the data. What if the platform’s
+servers are not secure? What prevents authorized agents or even the
+trusted platform keeping the data from writing false entries? In any event, if
+users can trust the platform, why is there a need for a blockchain to execute
+and record the ERC20 token or any other type of payment? After all, if the
+underlying data is corrupted, then the payments will be wrong, and if the
+data is correct, then users may as well trust the platform to credit accounts
+honestly.
+
+GeeqChain provides an alternative to ERC20. New instances of federated
+chains can be created through the issue of a signed genesis block from GeeqCorp.
+Transactions involving GeeqCoins on these new chains would follow
+standard GeeqCoin protocol. Native tokens, however, could follow their own
+business logic as needed by the application. Smart contracts would be run on
+the new chain itself and would not depend on any central chain for validation.
+The main advantages of such an approach are that it is cheaper, faster,
+and also more secure. Transactions would cost fractions of a cent instead of
+fractions of a dollar. Transactions would also be finalized as blocks were written
+and would be picked up for validation as they were submitted. Finally, all
+data relevant to the business logic of the application would be written
+immutably into the platform’s genesis block and verified by a protocol offering
+SPS.
+
+## <a name="conclusion">6. Conclusion</a>
+
+GeeqChain is a scalable, inexpensive, and computationally light approach
+to validating blockchains using a new protocol called the Catastrophic Dissent
+Mechanism (CDM). The CDM uses anonymous actors as validators who
+are free to join and leave the system as they please. The mechanism gives
+all actors strong incentives to behave honestly, both as individuals, and as
+members of coalitions who might benefit from compromising the integrity of
+the blockchain. If there is at least one honest node, it will write an honest
+block to a valid chain. Users are able to discover honest chains and will
+always choose it for their transactions. Dishonest chains become orphaned.
+In other words, GeeqChains protect the integrity of blocks and transactions
+using Proof of Honesty rather than Proof of Work or Proof of Stake. If even
+one node is honest, no tokens can be stolen from conscientious users. As a
+result, GeeqChain is 99% Byzantine Fault Tolerant (BFT) and achieves consensus
+by checking for lack of dissent, rather than by affirmatively trying to
+establish unanimity.
+
+We further develop a communications protocol and a system of self-enforcing
+audits that imply that honest behavior on the part of all nodes is the only
+coalition-proof equilibrium of the validation mechanism. That is, even if
+nodes are free to communicate, collude, and conspire to act in unison, any
+self-interested coalition will find that honest behavior gives its members the
+highest possible payoff. As a result, the CDM creates a blockchain with
+Strategically Provable Security.
+
+The CDM is a flexible protocol which allows new instances of GeeqChains
+to be created and then specialized in a number of ways. In particular, it is
+easy to construct federated instances of GeeqChains such that tokens can
+move across them all. This brings three key advantages to GeeqChain. First,
+it is possible to split a GeeqChain into two or more federated instances and
+partition the user accounts among them. As a result, GeeqChain is infinitely
+scalable. If the transactions load becomes too large for one chain to handle,
+new federated instances can be created until each handles an efficient number
+of transactions per second. Federated instances can also be merged if
+transactions volume drops off. Second, new instances of federated chains
+that use business logic or protocols that are different from the basic CDM
+outlined here, or which contain upgrades or bug fixes, can be created. Users
+and validators can choose to remain on the original chain or migrate to the
+new one. As a result, improvements, alterations, and fixes can be implemented
+without breaking protocol or creating hard forks. In addition, this
+does not require a complicated governance structure to implement. Users
+and validators can vote with their feet if they agree it would be better to use
+the new chain than continue to use the original one. Finally, federated
+instances of GeeqChain can also work with tokens besides GeeqCoin, using
+many different types of business logic while offering Strategically Provable
+Security. As a result, GeeqChain offers a flexible alternative to Ethereum’s
+ERC20 standard on which to build new blockchain platforms.
+
+Perhaps the most import aspect of GeeqChain is that it offers this level of
+security and flexibility at extremely low cost. It is not burdened by large networks
+doing proof of work or stake-holders that need to be compensated for
+posting large bonds. Validating networks of arbitrary size can be used, in
+which each node can still be run on a standard home computer using existing
+broadband connections. The cost of validating transactions on a 100
+node network is less than .06 ¢ and scales up linearly with the number of
+nodes. This creates large potential for revenue in every application or and
+opportunities to provide services on a large scale at very low cost.
+
+In conclusion, the GeeqChain platform using the CDM protocol solves the
+most significant outstanding problems facing Blockchain today. GeeqChain
+can scale to handle arbitrary numbers of transactions per second. GeeqChain
+can be deployed as a system of federated chains that share a common token
+or which interact with heterogeneous tokens using different business logic.
+GeeqChains can be upgraded or altered without the use of hard forks or
+breaking the rule that code is law. GeeqChain can be implemented with
+enough anonymity and decentralization to protect user privacy and satisfy
+most cryptoanarchists, or to comply with KYC, AML and other regulatory
+requirements. Finally, GeeqChain offers an unprecedented level of transaction
+verification security at a lower cost than any existing platform.
 
 ### References
 
