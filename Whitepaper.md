@@ -2,10 +2,11 @@
 ## A Better Approach to Blockchain
 
 **John P. Conley<sup>[1](#en1)</sup>**
+
 Version 1.25
 January 2018
 
-##Abstract
+## Abstract
 
 We propose a scalable, inexpensive, and computationally light approach to building blockchains called the Catastrophic Dissent Mechanism (CDM). The CDM is based on game theory and economic mechanism design and takes a completely new approach to transaction validation: Proof of Honesty (PoH). The network of validators constructs blocks that contain enough data for users to independently verify that the chain is “honest” in the sense that it contains only valid transactions and that the chain as a whole follows protocol. This permits a system of audits that gives all actors strong incentives to behave honestly, both as individuals, and as members of coalitions who might benefit by compromising the integrity of the blockchain. As a result, the CDM offers users Strategically Provable Security (SPS), in effect, 100% Byzantine Fault Tolerance (BFT). The protocol also allows for the creation of an ecosystem of federated chains that can safely share GeeqCoins and other native tokens, but which can support many different types of internal business logic. This makes GeeqChain suitable for a wide variety of use cases, allows for upgrades and bug fixes without breaking protocol or instituting hard forks, and offers an alternative to Ethereum’s ERC20 standard for startups wishing to create new platforms to take advantage of blockchain’s potential.
 
