@@ -12,28 +12,28 @@ We propose a scalable, inexpensive, and computationally light approach to buildi
 
 ### Table of Contents
 
-* 1. Introduction
-* 2. Outstanding Problems with Existing Blockchains
+1. Introduction
+2. Outstanding Problems with Existing Blockchains
     * 2.1 Security
     * 2.2 High Cost
     * 2.3 Scalability
-* 3. GeeqChain Basics
+3. GeeqChain Basics
     * 3.1 Genesis Blocks
     * 3.3 Network and Communications
     * 3.4 An Example of a Consensus Game
-* 4. GeeqChain as a Solution
+4. GeeqChain as a Solution
     * 4.1 Security
     * 4.2 Cost
     * 4.3 Scalability
     * 4.4 Updating Protocols without Violating Protocol
-* 5. Applications
+5. Applications
     * 5.1 Micropayment Platform
     * 5.2 General Payment Platform
     * 5.3 University Student ID Card Cashless Payments
     * 5.4 Tokenized Trading of Assets
     * 5.5 Validation of Records and IoT data
     * 5.6 Generalized Platform for Other Blockchain Startups
-* 6. Conclusion
+6. Conclusion
 
 ## 1. Introduction
 
