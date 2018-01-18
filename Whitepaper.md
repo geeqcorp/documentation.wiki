@@ -238,7 +238,7 @@ keeping ordinary records for hospitals, government agencies, or large companies
 might require writing many hundreds of data items into a blockchain
 per second.
 
-## <a name="geeqchain_basics">2. GeeqChain Basics</a>
+## <a name="geeqchain_basics">3. GeeqChain Basics</a>
 
 GeeqChain is a flexible platform that is built around interoperable federated
 instances of blockchain tailored to different use cases. Basic protocols
