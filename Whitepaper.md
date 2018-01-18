@@ -1,7 +1,7 @@
 # GeeqChain
 ## A Better Approach to Blockchain
 
-**John P. Conley<sup>[1](#en1)</sup>**
+**John P. Conley<sup>[\[1\]](#en1)</sup>**
 
 Version 1.25
 January 2018
