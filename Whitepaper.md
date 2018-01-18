@@ -14,13 +14,13 @@ We propose a scalable, inexpensive, and computationally light approach to buildi
 
 1. Introduction
 2. Outstanding Problems with Existing Blockchains
-    * 2.1 Security
-    * 2.2 High Cost
-    * 2.3 Scalability
+    1. Security
+    2. High Cost
+    3. Scalability
 3. GeeqChain Basics
-    * 3.1 Genesis Blocks
-    * 3.3 Network and Communications
-    * 3.4 An Example of a Consensus Game
+    1. Genesis Blocks
+    2. Network and Communications
+    3. An Example of a Consensus Game
 4. GeeqChain as a Solution
     * 4.1 Security
     * 4.2 Cost
