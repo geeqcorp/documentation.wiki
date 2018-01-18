@@ -59,7 +59,7 @@ Gou, S, (2017) “Cypherium: A Scalable and Permissionless Smart Contract Platfo
 Zheng, Z., S. Xie, H.-N. Dai, and H. Wang (2017). “Blockchain Challenges and Opportunities: A Survey” International Journal of Electric and Hybrid Vehicles, pp. 1–23.
 
 ### Endnotes
-<a name="en1">1</a>: I would like to thank Stephanie So of Vanderbilt University for her contributions in developing
+<a name="en1">\[1\]</a> I would like to thank Stephanie So of Vanderbilt University for her contributions in developing
 the ideas in this paper, Ric Asselstine of Terepac Corporation for his vision and work to
 bring these ideas into reality, and Yorke Rhodes of Microsoft for turning my attention to
 blockchain and cryptocurrencies in the first place.
