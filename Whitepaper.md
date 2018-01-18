@@ -5,8 +5,6 @@
 
 Version 1.25 - January 2018
 
-[Get the PDF](https://geeqcorp.github.io/papers/geeq_white_paper.pdf)
-
 ## Abstract
 
 We propose a scalable, inexpensive, and computationally light approach to building blockchains called the Catastrophic
